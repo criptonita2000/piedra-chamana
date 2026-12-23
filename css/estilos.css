@@ -278,6 +278,46 @@ a {
   object-fit: cover;
 }
 
+/* Para fotos tomadas con el celular en vertical */
+.foto-vertical {
+  aspect-ratio: 3 / 4;
+}
+
+.galeria {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+@media (min-width: 40rem) {
+  .galeria {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .foto-completa {
+    grid-column: 1 / -1;
+    aspect-ratio: 2 / 1;
+  }
+
+  .galeria-tres {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Agradecimiento a quien compartió las fotos */
+.gracias {
+  padding-block: 1.75rem;
+  background: #e3d9c8;
+}
+
+.gracias p {
+  margin: 0;
+}
+
+.tras-galeria {
+  margin-top: 1.5rem;
+}
+
 /* 6. Inicio */
 .portada {
   position: relative;
@@ -427,6 +467,21 @@ a {
     height: clamp(16rem, 32vw, 25rem);
     width: 100%;
     aspect-ratio: auto;
+  }
+}
+
+/* Portadas de paisaje: sombra oscura en vez de verde, para no apagar los colores */
+.portada-atardecer .foto img {
+  object-position: 65% 75%;
+}
+
+.portada-foto .foto:has(img)::after {
+  background: linear-gradient(90deg, rgb(43 36 32 / 0.75) 35%, rgb(43 36 32 / 0) 75%);
+}
+
+@media (max-width: 63.99rem) {
+  .portada-foto .foto:has(img)::after {
+    background: linear-gradient(rgb(43 36 32 / 0.75) 35%, rgb(43 36 32 / 0) 70%);
   }
 }
 

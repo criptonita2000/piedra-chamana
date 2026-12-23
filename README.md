@@ -20,7 +20,7 @@ Si cambias algo y no lo ves, recarga con `Ctrl + F5`.
 
 | Archivo | Para qué sirve |
 | --- | --- |
-| `*.html` | Las seis páginas. El menú y el pie se repiten en todas. |
+| `*.html` | Las ocho páginas. El menú y el pie se repiten en todas. |
 | `css/estilos.css` | Diseño. Los colores están al inicio, como variables. |
 | `js/main.js` | Menú, lectura de JSON, textos, contacto, fotos y próxima fiesta. |
 | `js/estado-via.js` | Aviso de la carretera. |

@@ -138,6 +138,30 @@
       "texto": "“Iglesia” es el nombre popular. No es un templo católico: es una construcción preinca."
     }
   },
+  "fotos": {
+    "agradecimiento": {
+      "texto": "Las fotos de este sitio son del Dr. Yerson Marlon Davila Bravo. Le agradecemos por compartirlas para mostrar Sexi, Cajamarca."
+    }
+  },
+  "pueblo": {
+    "presentacion": {
+      "texto": "Una plaza con flores, casas de teja entre cerros y una laguna junto a los pinos."
+    },
+    "casas": {
+      "texto": "Las casas de teja se juntan entre cerros de tierra rojiza y bosques de pinos y eucaliptos."
+    }
+  },
+  "cerro_la_cruz": {
+    "presentacion": {
+      "texto": "Cuando las nubes cubren el valle, el sol se oculta sobre un mar blanco y dorado."
+    },
+    "la_cruz": {
+      "texto": "En lo alto hay una cruz cubierta de adornos azules y rojos. Desde ahí se ven los cerros y el valle."
+    },
+    "antes_de_subir": {
+      "texto": "Pregunta en el pueblo por el camino y calcula tu regreso: después del atardecer oscurece. Lleva linterna y abrigo."
+    }
+  },
   "como_llegar": {
     "rutas": [
       {
