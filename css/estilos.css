@@ -1,0 +1,970 @@
+/* 1. Fuentes (guardadas en /fuentes, sin depender de Google) */
+@font-face {
+  font-family: "Fraunces";
+  src: url("../fuentes/fraunces.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("../fuentes/source-sans-3.woff2") format("woff2");
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+/* 2. Variables: cambia un color aquí y cambia en todo el sitio */
+:root {
+  --piedra: #f7f3ec;
+  --madera: #2b2420;
+  --tierra: #8a3f2b;
+  --planicie: #3f5b45;
+  --trigo: #d9a441; /* solo adornos y fondos, nunca texto sobre fondo claro */
+
+  --titulos: "Fraunces", Georgia, serif;
+  --texto: "Source Sans 3", "Segoe UI", sans-serif;
+
+  --ancho: 72rem;
+  --margen: clamp(1.25rem, 5vw, 3rem);
+}
+
+/* 3. Base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--piedra);
+  color: var(--madera);
+  font-family: var(--texto);
+  font-size: 1.125rem; /* 18 px */
+  line-height: 1.6;
+}
+
+main {
+  flex: 1; /* empuja el pie hasta abajo en páginas cortas */
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--titulos);
+  font-weight: 600;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2.25rem, 6vw, 4rem);
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+p {
+  margin: 0 0 1rem;
+  max-width: 65ch;
+}
+
+a {
+  color: var(--tierra);
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+
+.contenedor {
+  width: 100%;
+  max-width: calc(var(--ancho) + 2 * var(--margen));
+  margin-inline: auto;
+  padding-inline: var(--margen);
+}
+
+/* Enlace para saltar el menú: aparece al presionar Tab */
+.saltar {
+  position: absolute;
+  left: 1rem;
+  top: -5rem;
+  z-index: 10;
+  padding: 0.5rem 1rem;
+  background: var(--madera);
+  color: var(--piedra);
+}
+
+.saltar:focus {
+  top: 1rem;
+}
+
+/* 4. Cabecera y menú */
+.cabecera .contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding-block: 1rem;
+}
+
+.marca {
+  color: var(--madera);
+  font-family: var(--titulos);
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.1;
+  text-decoration: none;
+}
+
+.marca span {
+  display: block;
+  margin-top: 0.25rem;
+  font-family: var(--texto);
+  font-size: 1.0625rem;
+  font-weight: 400;
+}
+
+.menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu a {
+  display: block;
+  padding-block: 0.6rem;
+  border-bottom: 3px solid transparent;
+  color: var(--madera);
+  font-size: 1.0625rem;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  color: var(--tierra);
+}
+
+.menu a[aria-current="page"] {
+  border-color: var(--tierra);
+  font-weight: 600;
+}
+
+.menu-boton {
+  display: none;
+  min-height: 2.75rem;
+  padding: 0.4rem 1rem;
+  border: 2px solid var(--madera);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--madera);
+  font: 600 1.0625rem var(--texto);
+  cursor: pointer;
+}
+
+/* En pantallas angostas el menú se pliega. La clase "js" la pone cada página:
+   sin JavaScript, el menú queda siempre visible. */
+@media (max-width: 63.99rem) {
+  .js .menu-boton {
+    display: block;
+  }
+
+  .js .menu {
+    display: none;
+    flex-basis: 100%;
+  }
+
+  .js .menu-boton[aria-expanded="true"] + .menu {
+    display: block;
+  }
+
+  .js .menu ul {
+    flex-direction: column;
+  }
+}
+
+/* 5. Piezas que se repiten */
+.boton {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  background: var(--tierra);
+  color: var(--piedra);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.boton:hover {
+  background: var(--madera);
+}
+
+.boton:focus-visible {
+  outline-color: var(--madera);
+}
+
+/* Título de página, con el corte de un tronco asomando a la derecha */
+.titulo-pagina {
+  padding-block: clamp(3rem, 9vw, 7rem);
+  background: var(--planicie) url("../img/anillos.svg") no-repeat right -14rem center / 40rem;
+  color: var(--piedra);
+}
+
+.titulo-pagina h1,
+.titulo-pagina p {
+  max-width: 34rem;
+}
+
+.titulo-pagina p {
+  font-size: 1.25rem;
+}
+
+.titulo-pagina .boton:focus-visible {
+  outline-color: var(--piedra);
+}
+
+@media (max-width: 63.99rem) {
+  .titulo-pagina {
+    padding-bottom: 13rem;
+    background-position: right -8rem top calc(100% + 17rem);
+    background-size: 28rem;
+  }
+}
+
+.seccion {
+  padding-block: clamp(2.5rem, 6vw, 5rem);
+}
+
+/* Separador: una franja del mismo corte de tronco */
+.anillos {
+  height: 3.5rem;
+  margin: 0;
+  border: 0;
+  background: url("../img/anillos.svg") no-repeat center / 44rem;
+}
+
+/* Foto con proporción fija. Debajo queda el texto "Foto pendiente" hasta que exista el archivo */
+.foto {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3 / 2;
+  background: #e3d9c8; /* piedra clara, un tono más oscura */
+}
+
+.foto-pendiente {
+  position: absolute;
+  inset: auto 0 0;
+  margin: 0;
+  padding: 1rem;
+  font-size: 1.0625rem;
+}
+
+.foto img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 6. Inicio */
+.portada {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: calc(100vh - 5rem); /* pantalla completa menos la cabecera */
+  min-height: calc(100svh - 5rem);
+}
+
+.portada .contenedor {
+  position: relative;
+}
+
+.portada .foto {
+  position: absolute;
+  inset: 0;
+  aspect-ratio: auto;
+  background: none;
+}
+
+.portada .foto-pendiente {
+  inset: auto auto 1rem max(var(--margen), calc((100% - var(--ancho)) / 2));
+  max-width: 20rem;
+  padding: 0;
+  background: var(--planicie);
+}
+
+/* Capa verde sobre la foto, para que el título siempre se lea */
+.portada .foto:has(img)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  /* verde casi sólido hasta donde termina el texto (margen + 34rem) */
+  background: linear-gradient(
+    90deg,
+    rgb(63 91 69 / 0.95) calc(max(var(--margen), (100% - var(--ancho)) / 2) + 34rem),
+    rgb(63 91 69 / 0.1)
+  );
+}
+
+@media (max-width: 63.99rem) {
+  .portada {
+    align-items: flex-start;
+  }
+
+  .portada .foto:has(img)::after {
+    background: linear-gradient(rgb(63 91 69 / 0.95) 55%, rgb(63 91 69 / 0.1));
+  }
+}
+
+.via {
+  padding-block: 1.75rem;
+  background: #e3d9c8;
+}
+
+.via .contenedor {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.via h2 {
+  margin: 0;
+  font: 400 1.0625rem var(--texto);
+}
+
+.via p {
+  margin: 0;
+}
+
+.via .via-titulo {
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.via-icono {
+  flex: none;
+  width: 3.5rem;
+  height: 3.5rem;
+  padding: 0.6rem;
+  border-radius: 50%;
+  background: var(--madera);
+  color: var(--piedra);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.via[data-estado="verde"] .via-icono {
+  background: var(--planicie);
+}
+
+.via[data-estado="amarillo"] .via-icono {
+  background: var(--trigo);
+  color: var(--madera);
+}
+
+.via[data-estado="rojo"] .via-icono {
+  background: var(--tierra);
+}
+
+.accesos {
+  display: grid;
+  gap: 2.5rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.acceso {
+  position: relative; /* el enlace del título cubre toda la pieza */
+}
+
+.acceso h3 {
+  margin: 1rem 0 0.25rem;
+  font-size: 1.5rem;
+}
+
+.acceso h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.acceso p {
+  margin-bottom: 0;
+}
+
+/* En pantallas anchas alternan ancho y angosto, con las fotos a la misma altura */
+@media (min-width: 48rem) {
+  .accesos {
+    grid-template-columns: repeat(12, 1fr);
+    gap: 3.5rem 2rem;
+  }
+
+  .acceso-ancho {
+    grid-column: span 7;
+  }
+
+  .acceso-angosto {
+    grid-column: span 5;
+  }
+
+  .acceso .foto {
+    height: clamp(16rem, 32vw, 25rem);
+    width: 100%;
+    aspect-ratio: auto;
+  }
+}
+
+.fiesta {
+  margin-bottom: clamp(2.5rem, 6vw, 5rem);
+  padding-block: 2.5rem;
+  background: var(--trigo);
+}
+
+.fiesta a {
+  color: var(--madera);
+}
+
+.llegar {
+  display: grid;
+  gap: 2.5rem 4rem;
+}
+
+@media (min-width: 64rem) {
+  .llegar {
+    grid-template-columns: 1fr 1.2fr;
+  }
+}
+
+/* Ruta: línea continua donde hay asfalto, punteada donde es tierra */
+.ruta {
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ruta li {
+  position: relative;
+  padding: 0 0 1rem 2rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.ruta li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.35em;
+  z-index: 1;
+  width: 0.9rem;
+  height: 0.9rem;
+  border: 3px solid var(--tierra);
+  border-radius: 50%;
+  background: var(--piedra);
+}
+
+.ruta li:last-child::before {
+  background: var(--tierra);
+}
+
+.ruta li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: calc(0.45rem - 1.5px);
+  top: 0.8em;
+  height: 100%;
+  border-left: 3px solid var(--tierra);
+}
+
+.ruta li.ruta-tierra:not(:last-child)::after {
+  border-left-style: dotted;
+}
+
+.ruta span {
+  display: block;
+  font-weight: 400;
+}
+
+.mapa {
+  z-index: 0; /* evita que el mapa tape otros elementos */
+  min-height: 24rem;
+  padding: 1rem;
+  background: #e3d9c8;
+}
+
+.punto {
+  border: 3px solid var(--piedra);
+  border-radius: 50%;
+  background: var(--tierra);
+}
+
+.punto-bosque {
+  background: var(--planicie);
+}
+
+.punto-colmena {
+  background: var(--madera);
+}
+
+.mapa .leaflet-tooltip {
+  color: var(--madera);
+  font: 600 0.9375rem var(--texto);
+}
+
+/* 7. Bosque Petrificado y gentiles */
+.dos-columnas {
+  display: grid;
+  gap: 2rem 4rem;
+}
+
+@media (min-width: 48rem) {
+  .dos-columnas {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+
+  .dos-columnas.solo-texto {
+    align-items: start;
+  }
+}
+
+.dos-columnas p + h2,
+.dos-columnas p + h3 {
+  margin-top: 2rem;
+}
+
+.dos-columnas h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.nota {
+  padding: 1rem 1.25rem;
+  background: #e3d9c8;
+}
+
+/* Línea de tiempo: cuatro capas de color que suben, como subieron los Andes */
+.capas {
+  display: grid;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  color: var(--piedra);
+  counter-reset: paso;
+  list-style: none;
+}
+
+.capas li {
+  padding: 1.5rem;
+  counter-increment: paso;
+}
+
+.capas li::before {
+  content: counter(paso);
+  font: 600 2.5rem / 1 var(--titulos);
+}
+
+.capas h3 {
+  margin: 0.75rem 0 0.5rem;
+  font-size: 1.375rem;
+}
+
+.capas p {
+  margin: 0;
+}
+
+.capas li:nth-child(1) {
+  background: var(--planicie);
+}
+
+.capas li:nth-child(2) {
+  background: var(--madera);
+}
+
+.capas li:nth-child(3) {
+  background: #e3d9c8;
+  color: var(--madera);
+}
+
+.capas li:nth-child(4) {
+  background: var(--tierra);
+}
+
+@media (min-width: 64rem) {
+  .capas {
+    grid-template-columns: repeat(4, 1fr);
+    align-items: end;
+  }
+
+  .capas li:nth-child(1) {
+    min-height: 15rem;
+  }
+
+  .capas li:nth-child(2) {
+    min-height: 17rem;
+  }
+
+  .capas li:nth-child(3) {
+    min-height: 19rem;
+  }
+
+  .capas li:nth-child(4) {
+    min-height: 24rem;
+  }
+}
+
+.cuidado {
+  padding-block: clamp(2.5rem, 6vw, 4.5rem);
+  background: var(--tierra);
+  color: var(--piedra);
+}
+
+.cuidado h2 {
+  max-width: 18ch;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+}
+
+.cuidado ul {
+  margin: 0 0 1rem;
+  padding-left: 1.25rem;
+}
+
+.cuidado p:last-child {
+  margin-bottom: 0;
+}
+
+.seccion-final {
+  padding-bottom: clamp(2.5rem, 6vw, 5rem);
+}
+
+/* 8. Tradiciones */
+.trilla {
+  align-items: start;
+}
+
+.pasos {
+  margin: 1.5rem 0;
+  padding: 0;
+  counter-reset: paso;
+  list-style: none;
+}
+
+.pasos li {
+  position: relative;
+  margin-bottom: 1.25rem;
+  padding-left: 3.75rem;
+  counter-increment: paso;
+}
+
+.pasos li::before {
+  content: counter(paso);
+  position: absolute;
+  left: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: var(--trigo);
+  font: 600 1.25rem / 2.5rem var(--titulos);
+  text-align: center;
+}
+
+.pasos h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.375rem;
+}
+
+.pasos p {
+  margin: 0;
+}
+
+.tres-columnas {
+  display: grid;
+  gap: 2rem 3rem;
+}
+
+@media (min-width: 48rem) {
+  .tres-columnas {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.calendario {
+  padding-block: clamp(2.5rem, 6vw, 5rem);
+  background: #e3d9c8;
+}
+
+.filtro {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-block: 1.5rem;
+}
+
+.filtro[hidden] {
+  display: none;
+}
+
+.filtro button {
+  min-height: 2.75rem;
+  padding: 0.4rem 0.9rem;
+  border: 2px solid var(--madera);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--madera);
+  font: 1.0625rem var(--texto);
+  cursor: pointer;
+}
+
+.filtro button:hover {
+  background: var(--piedra);
+}
+
+.filtro button[aria-pressed="true"] {
+  background: var(--madera);
+  color: var(--piedra);
+}
+
+.filtro button:focus-visible {
+  outline-color: var(--tierra);
+}
+
+.calendario-aviso {
+  font-weight: 600;
+}
+
+.eventos {
+  margin: 0 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+
+.eventos li {
+  display: grid;
+  gap: 0 2rem;
+  padding-block: 1.25rem;
+  border-top: 2px solid var(--madera);
+}
+
+.eventos h3,
+.eventos p {
+  margin: 0;
+}
+
+.eventos h3 {
+  font-size: 1.5rem;
+}
+
+/* En pantallas anchas la fecha va a la izquierda, como en un almanaque */
+@media (min-width: 48rem) {
+  .eventos li {
+    grid-template-columns: 17rem 1fr;
+  }
+
+  .eventos li > * {
+    grid-column: 2;
+  }
+
+  .eventos li > p:first-child {
+    grid-column: 1;
+    grid-row: 1;
+  }
+}
+
+/* 9. Productos */
+.artesanias {
+  display: grid;
+  gap: 3rem 2rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.artesanias h3,
+.comidas h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.5rem;
+}
+
+.artesanias .foto {
+  margin-bottom: 1rem;
+}
+
+.artesanias p {
+  margin-bottom: 0.5rem;
+}
+
+.precio {
+  font-weight: 600;
+}
+
+.artesanias .boton {
+  margin-top: 0.5rem;
+}
+
+@media (min-width: 48rem) {
+  .artesanias {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* El primero (el sombrero) ocupa todo el ancho, con la foto al costado */
+  .artesanias li:first-child:has(.foto) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 2rem 3rem;
+    align-items: center;
+  }
+
+  .artesanias li:first-child h3 {
+    font-size: 2.25rem;
+  }
+}
+
+.manos {
+  padding-block: clamp(2.5rem, 6vw, 4.5rem);
+  background: var(--planicie);
+  color: var(--piedra);
+}
+
+.manos .foto {
+  color: var(--madera);
+}
+
+.comidas {
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.comidas li {
+  margin-bottom: 1rem;
+}
+
+.comidas h3 {
+  font-size: 1.375rem;
+}
+
+.comidas p {
+  margin: 0;
+}
+
+/* 10. Visita */
+.llegar h3 {
+  margin: 1.75rem 0 0.5rem;
+  font-size: 1.5rem;
+}
+
+.preparar {
+  padding-block: clamp(2.5rem, 6vw, 4.5rem);
+  background: #e3d9c8;
+}
+
+.preparar ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.preguntas {
+  max-width: 48rem;
+  margin-top: 1.5rem;
+  border-bottom: 2px solid var(--madera);
+}
+
+.preguntas details {
+  border-top: 2px solid var(--madera);
+}
+
+.preguntas summary {
+  padding-block: 1rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.preguntas summary:focus-visible {
+  outline-offset: -3px; /* hacia adentro, para no tapar la respuesta */
+}
+
+.preguntas summary:hover {
+  color: var(--tierra);
+}
+
+.contacto-visita {
+  padding-block: clamp(2.5rem, 6vw, 4.5rem);
+  background: var(--planicie);
+  color: var(--piedra);
+}
+
+.contacto-visita .boton:focus-visible {
+  outline-color: var(--piedra);
+}
+
+.contacto-boton {
+  margin-bottom: 0;
+  font-weight: 600;
+}
+
+/* 11. Pie de página */
+.pie {
+  padding-block: 3rem;
+  background: var(--madera);
+  color: var(--piedra);
+  font-size: 1.0625rem;
+}
+
+.pie a {
+  color: inherit;
+}
+
+.pie h2 {
+  font-size: 1.375rem;
+}
+
+.pie-columnas {
+  display: grid;
+  gap: 2rem 4rem;
+}
+
+@media (min-width: 48rem) {
+  .pie-columnas {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+.fuentes {
+  margin-top: 1.5rem;
+}
+
+.fuentes summary {
+  width: fit-content;
+  padding-block: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fuentes li {
+  margin-bottom: 0.4rem;
+}
+
+/* 12. Movimiento: solo si la persona no pidió reducirlo */
+@media (prefers-reduced-motion: no-preference) {
+  .boton,
+  .menu a {
+    transition: background-color 0.2s, color 0.2s;
+  }
+}

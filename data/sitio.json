@@ -1,0 +1,244 @@
+{
+  "nombre": "Piedra Chamana · Sexi, Cajamarca",
+  "contacto": {
+    "whatsapp": "",
+    "mensaje": "Hola, vi la página de Piedra Chamana y quiero planificar una visita a Sexi, Cajamarca."
+  },
+  "distrito": {
+    "provincia": "Santa Cruz",
+    "region": "Cajamarca",
+    "creado": {
+      "valor": 1942,
+      "fuentes": [1]
+    },
+    "altitud_m": {
+      "valor": 2500,
+      "aproximado": true,
+      "fuentes": [2]
+    },
+    "poblacion": {
+      "valor": 312,
+      "nota": "Censo 2025",
+      "fuentes": [3]
+    },
+    "historia": {
+      "texto": "Sus primeros pobladores actuales llegaron de Llama a inicios del siglo XX. Eran ganaderos y agricultores.",
+      "fuentes": [1]
+    },
+    "presentacion": {
+      "texto": "Sexi es un distrito de la provincia de Santa Cruz, en Cajamarca, creado en 1942. El pueblo está a unos 2,500 m de altitud y el distrito tiene 312 habitantes, según el Censo 2025.",
+      "fuentes": [1, 2, 3]
+    }
+  },
+  "bosque": {
+    "edad_millones_anios": {
+      "valor": 39,
+      "aproximado": true,
+      "fuentes": [4]
+    },
+    "origen": {
+      "pasos": [
+        {
+          "titulo": "Un bosque tropical",
+          "texto": "Los troncos que hoy ves eran árboles de un bosque tropical."
+        },
+        {
+          "titulo": "La erupción",
+          "texto": "Hace unos 39 millones de años, una erupción volcánica lo enterró."
+        },
+        {
+          "titulo": "De madera a piedra",
+          "texto": "Bajo tierra, la madera se convirtió en piedra."
+        },
+        {
+          "titulo": "Los Andes se levantan",
+          "texto": "El levantamiento de los Andes subió los fósiles hasta donde están hoy, a más de 2,400 m de altitud."
+        }
+      ],
+      "fuentes": [4, 5]
+    },
+    "altitud_m": {
+      "minima": 2400,
+      "maxima": 2600,
+      "fuentes": [4, 5]
+    },
+    "canion": {
+      "rio": "Chancay",
+      "profundidad_m": 1500,
+      "aproximado": true,
+      "fuentes": [4, 5]
+    },
+    "palo_tendido": {
+      "texto": "Es el tronco más grande del bosque: mide poco más de 10 m.",
+      "fuentes": [5]
+    },
+    "nombre_chamana": {
+      "texto": "La chamana es un arbusto que crece en la zona.",
+      "fuentes": [6]
+    },
+    "desde_el_pueblo": {
+      "distancia_km": 1.5,
+      "minutos_a_pie": 30,
+      "aproximado": true,
+      "fuentes": [2, 6]
+    },
+    "patrimonio_cultural": {
+      "valor": 1997,
+      "fuentes": [7]
+    },
+    "proteccion": {
+      "texto": "La ley prohíbe llevarse o dañar los fósiles.",
+      "fuentes": [2]
+    },
+    "que_es": {
+      "texto": "Es una meseta con troncos fósiles de un bosque que quedó enterrado hace unos 39 millones de años. Está a unos 30 minutos a pie del pueblo de Sexi y es Patrimonio Cultural de la Nación desde 1997.",
+      "fuentes": [4, 6, 7]
+    },
+    "que_se_ve": {
+      "texto": "Verás troncos convertidos en piedra sobre una meseta entre 2,400 y 2,600 m de altitud. Desde ahí se mira un cañón del río Chancay de unos 1,500 m de profundidad.",
+      "fuentes": [4, 5]
+    }
+  },
+  "gentiles": {
+    "aviso": "Estos lugares guardan restos frágiles. Se visitan solo con guía local y sin tocar nada.",
+    "lugares": [
+      {
+        "id": "shuyundo",
+        "nombre": "Iglesia de Shuyundo",
+        "texto": "Está en lo alto de una quebrada, en el cerro Shuyundo. Tiene una puerta y siete aberturas por donde entra la luz. La fachada mide unos 5 m por 3 m, y el muro principal tiene unos 50 cm de espesor. Una de las fuentes la describe como posible vivienda refugio.",
+        "foto": "img/shuyundo.jpg",
+        "fuentes": [6, 7]
+      },
+      {
+        "id": "al-pie-de-la-pena",
+        "nombre": "Al Pie de la Peña",
+        "texto": "Cuevas profundas de entrada triangular, donde se han encontrado restos de cerámica.",
+        "foto": null,
+        "fuentes": [6]
+      },
+      {
+        "id": "la-torre",
+        "nombre": "La Torre",
+        "texto": "Una gran roca sostenida por una columna de barro de unos 2 m.",
+        "foto": "img/la-torre.jpg",
+        "fuentes": [6]
+      },
+      {
+        "id": "la-huaca",
+        "nombre": "La Huaca",
+        "texto": "Una piedra labrada, una fuente y restos de cerámica.",
+        "foto": null,
+        "fuentes": [6]
+      }
+    ],
+    "quienes": {
+      "texto": "En los Andes se llama gentiles a los antiguos pobladores. En el distrito de Sexi quedan una construcción preinca, cuevas, una piedra labrada y restos de cerámica."
+    },
+    "nombre_iglesia": {
+      "texto": "“Iglesia” es el nombre popular. No es un templo católico: es una construcción preinca."
+    }
+  },
+  "como_llegar": {
+    "rutas": [
+      {
+        "nombre": "Por La Colmena",
+        "recomendada": true,
+        "paradas": ["Chiclayo", "Chongoyape", "Llama", "La Colmena", "Sexi"],
+        "texto": "Esta es la ruta recomendada. No hay bus directo: averigua antes cómo harás el tramo de La Colmena a Sexi.",
+        "fuentes": [2]
+      },
+      {
+        "nombre": "Por Catache",
+        "recomendada": false,
+        "paradas": ["Catache", "Sexi"],
+        "texto": "También se llega por Catache, cruzando el río Chancay. Después se sube por una vía empinada y sin asfaltar.",
+        "fuentes": [2]
+      }
+    ],
+    "que_llevar": {
+      "lista": ["Agua", "Sombrero", "Protector solar"],
+      "fuentes": [2]
+    },
+    "lluvia": {
+      "texto": "Las dos rutas pueden quedar intransitables. Si llovió en los últimos días, pregunta por la vía antes de salir.",
+      "fuentes": [2]
+    },
+    "altura": {
+      "texto": "El pueblo está a unos 2,500 m y puede darte soroche. Descansa al llegar, antes de caminar al bosque.",
+      "fuentes": [2]
+    },
+    "mejor_epoca": {
+      "texto": "De diciembre a abril es temporada de lluvias y la vía puede cortarse. De mayo a noviembre ese riesgo baja. En julio y agosto, además, es la trilla."
+    },
+    "dormir": {
+      "texto": "El alojamiento es limitado, así que coordínalo antes de viajar. Todavía no tenemos una lista confirmada de hospedajes ni de lugares para comer.",
+      "fuentes": [2]
+    }
+  },
+  "tradiciones": {
+    "trilla": {
+      "texto": "En julio y agosto, Sexi separa el grano del trigo con la fuerza de sus caballos.",
+      "pasos": [
+        {
+          "titulo": "Todos ayudan",
+          "texto": "La trilla se hace en minga: es trabajo comunal."
+        },
+        {
+          "titulo": "Los caballos giran",
+          "texto": "Dan vueltas dentro de un cerco circular y pisan el trigo. Así se separa el grano."
+        },
+        {
+          "titulo": "Se comparte el almuerzo",
+          "texto": "Quienes trabajan juntos también comen juntos."
+        },
+        {
+          "titulo": "Empanadas a las 4",
+          "texto": "A las 4 de la tarde se reparten empanadas."
+        },
+        {
+          "titulo": "La cena",
+          "texto": "El día termina con un guiso de cabrito o de cordero."
+        }
+      ],
+      "fuentes": [8]
+    },
+    "siembra": {
+      "texto": "De enero a marzo se siembra el trigo con yunta y arado de madera.",
+      "fuentes": [8]
+    },
+    "rodeo": {
+      "texto": "El ganado vive suelto en los campos. En el rodeo se junta para marcarlo.",
+      "fuentes": [6]
+    },
+    "maraton": {
+      "texto": "Nació en 1996 como una carrera de unos 10 km, de La Colmena a Sexi, en noviembre. Estamos confirmando si se sigue corriendo.",
+      "fuentes": [8]
+    }
+  },
+  "productos": {
+    "quien_lo_hace": {
+      "texto": "Las mujeres de Sexi tejen los sombreros a crochet y los varones tallan la madera. Las mantas y los ponchos se hacen con lana hilada y teñida a mano, en telar de cintura, una técnica de origen prehispánico.",
+      "fuentes": [1, 6]
+    }
+  },
+  "mapa": [
+    {
+      "id": "pueblo",
+      "nombre": "Pueblo de Sexi",
+      "lat": -6.56284,
+      "lng": -79.05118
+    },
+    {
+      "id": "bosque",
+      "nombre": "Bosque Petrificado (referencial)",
+      "lat": -6.58112,
+      "lng": -79.0495
+    },
+    {
+      "id": "colmena",
+      "nombre": "Desvío La Colmena",
+      "lat": -6.51796,
+      "lng": -79.06349
+    }
+  ]
+}

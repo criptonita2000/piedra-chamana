@@ -1,0 +1,13 @@
+{
+  "fiestas": [
+    { "id": "cruces", "nombre": "Fiesta de las Cruces", "mes": 5, "dia_inicio": 1, "dia_fin": 2, "texto": "", "mostrar": true, "confirmado": false, "fuentes": [6] },
+    { "id": "corral-viejo", "nombre": "Fiesta de Corral Viejo", "mes": 6, "dia_inicio": null, "dia_fin": null, "texto": "", "mostrar": false, "confirmado": false, "fuentes": [6, 8] },
+    { "id": "santa-rosa", "nombre": "Fiesta de Santa Rosa", "mes": null, "dia_inicio": null, "dia_fin": null, "texto": "", "mostrar": false, "confirmado": false, "fuentes": [6, 8] },
+    { "id": "maraton", "nombre": "Maratón Piedra Chamana", "mes": 11, "dia_inicio": null, "dia_fin": null, "texto": "Unos 10 km, de La Colmena a Sexi.", "mostrar": true, "confirmado": false, "fuentes": [8] },
+    { "id": "aniversario", "nombre": "Aniversario del distrito", "mes": null, "dia_inicio": null, "dia_fin": null, "texto": "", "mostrar": false, "confirmado": false, "fuentes": [6] }
+  ],
+  "actividades": [
+    { "id": "siembra", "nombre": "Siembra del trigo", "meses": [1, 2, 3], "texto": "Con yunta y arado de madera.", "fuentes": [8] },
+    { "id": "trilla", "nombre": "La trilla", "meses": [7, 8], "texto": "Los caballos pisan el trigo para separar el grano.", "fuentes": [8] }
+  ]
+}

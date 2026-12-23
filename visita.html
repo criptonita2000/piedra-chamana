@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planifica tu visita · Sexi, Cajamarca</title>
+  <meta name="description" content="Cómo llegar al distrito de Sexi, Cajamarca, desde Chiclayo, qué llevar y qué coordinar antes de viajar al Bosque Petrificado.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Planifica tu visita · Sexi, Cajamarca">
+  <meta property="og:description" content="Cómo llegar al distrito de Sexi, Cajamarca, desde Chiclayo, qué llevar y qué coordinar antes de viajar al Bosque Petrificado.">
+  <meta property="og:url" content="https://criptonita2000.github.io/piedra-chamana/visita.html">
+  <meta property="og:image" content="https://criptonita2000.github.io/piedra-chamana/img/compartir.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Piedra Chamana: un bosque de 39 millones de años en Sexi, Cajamarca">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/anillos.svg" type="image/svg+xml">
+  <link rel="preload" href="fuentes/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/main.js" defer></script>
+  <script src="js/estado-via.js" defer></script>
+  <script src="js/mapa.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="index.html">Piedra Chamana <span>Sexi, Cajamarca</span></a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="bosque-petrificado.html">Bosque Petrificado</a></li>
+          <li><a href="gentiles.html">Huellas de los gentiles</a></li>
+          <li><a href="tradiciones.html">Tradiciones</a></li>
+          <li><a href="productos.html">Hecho en Sexi</a></li>
+          <li><a href="visita.html" aria-current="page">Planifica tu visita</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <div class="titulo-pagina">
+      <div class="contenedor">
+        <h1>Planifica tu visita</h1>
+        <p>Desde Chiclayo hay asfalto hasta La Colmena. Luego quedan unos 9 km de tierra hasta Sexi.</p>
+      </div>
+    </div>
+
+    <!-- Estado de la carretera: js/estado-via.js cambia estos textos si hay un reporte reciente -->
+    <section class="via" id="estado-via" data-estado="sin-informacion" aria-labelledby="via-encabezado">
+      <div class="contenedor">
+        <svg class="via-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 9a3.5 3.5 0 1 1 5 3.2c-1 .5-1.5 1.1-1.5 2.3M12 18v.5"/></svg>
+        <div>
+          <h2 id="via-encabezado">Carretera La Colmena - Sexi</h2>
+          <p class="via-titulo">Sin información reciente. Consulta antes de viajar</p>
+          <p class="via-mensaje"></p>
+          <p class="via-fecha"></p>
+          <p class="via-lluvias" hidden>Es temporada de lluvias. Revisa los avisos de <a href="https://www.senamhi.gob.pe/">SENAMHI</a> antes de viajar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor llegar">
+        <div>
+          <h2>Cómo llegar desde Chiclayo</h2>
+          <ol class="ruta">
+            <li>Chiclayo</li>
+            <li>Chongoyape</li>
+            <li>Llama</li>
+            <li class="ruta-tierra">La Colmena <span>Aquí termina el asfalto. Siguen unos 9 km de tierra.</span></li>
+            <li>Sexi</li>
+          </ol>
+          <p data-texto="como_llegar.rutas.0.texto">Esta es la ruta recomendada. No hay bus directo: averigua antes cómo harás el tramo de La Colmena a Sexi.</p>
+          <h3>La otra ruta</h3>
+          <p data-texto="como_llegar.rutas.1.texto">También se llega por Catache, cruzando el río Chancay. Después se sube por una vía empinada y sin asfaltar.</p>
+          <h3>Si llueve</h3>
+          <p data-texto="como_llegar.lluvia.texto">Las dos rutas pueden quedar intransitables. Si llovió en los últimos días, pregunta por la vía antes de salir.</p>
+        </div>
+        <div class="mapa" id="mapa" role="region" aria-label="Mapa de Sexi, Cajamarca">Cargando el mapa…</div>
+      </div>
+    </section>
+
+    <section class="preparar">
+      <div class="contenedor tres-columnas">
+        <div>
+          <h2>Mejor época</h2>
+          <p data-texto="como_llegar.mejor_epoca.texto">De diciembre a abril es temporada de lluvias y la vía puede cortarse. De mayo a noviembre ese riesgo baja. En julio y agosto, además, es la trilla.</p>
+        </div>
+        <div>
+          <h2>Qué llevar</h2>
+          <ul>
+            <li>Agua</li>
+            <li>Sombrero</li>
+            <li>Protector solar</li>
+          </ul>
+        </div>
+        <div>
+          <h2>La altura</h2>
+          <p data-texto="como_llegar.altura.texto">El pueblo está a unos 2,500 m y puede darte soroche. Descansa al llegar, antes de caminar al bosque.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor dos-columnas">
+        <div class="foto">
+          <p class="foto-pendiente">Foto pendiente: la plaza o una vista del pueblo</p>
+          <picture>
+            <source srcset="img/pueblo.webp" type="image/webp">
+            <img src="img/pueblo.jpg" alt="Vista del pueblo de Sexi, Cajamarca" loading="lazy">
+          </picture>
+        </div>
+        <div>
+          <h2>El pueblo</h2>
+          <p data-texto="distrito.presentacion.texto">Sexi es un distrito de la provincia de Santa Cruz, en Cajamarca, creado en 1942. El pueblo está a unos 2,500 m de altitud y el distrito tiene 312 habitantes, según el Censo 2025.</p>
+          <p data-texto="distrito.historia.texto">Sus primeros pobladores actuales llegaron de Llama a inicios del siglo XX. Eran ganaderos y agricultores.</p>
+          <h3>Dónde dormir y comer</h3>
+          <p data-texto="como_llegar.dormir.texto">El alojamiento es limitado, así que coordínalo antes de viajar. Todavía no tenemos una lista confirmada de hospedajes ni de lugares para comer.</p>
+          <p><a href="productos.html">Mira qué se come en Sexi</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cuidado">
+      <div class="contenedor">
+        <h2>Deja todo como lo encontraste</h2>
+        <ul>
+          <li>No te lleves ni dañes los fósiles: está prohibido por ley.</li>
+          <li>Visita las huellas de los gentiles solo con guía local y sin tocar nada.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor">
+        <h2>Preguntas frecuentes</h2>
+        <div class="preguntas">
+        <details>
+          <summary>¿Hay bus directo a Sexi, Cajamarca?</summary>
+          <p>No. La ruta recomendada pasa por Chongoyape, Llama y La Colmena. Desde ahí quedan unos 9 km de tierra.</p>
+        </details>
+        <details>
+          <summary>¿Qué tan lejos está el Bosque Petrificado del pueblo?</summary>
+          <p>A unos 30 minutos a pie.</p>
+        </details>
+        <details>
+          <summary>¿Cobran ingreso al bosque? ¿Tiene horario?</summary>
+          <p>Todavía no lo hemos confirmado. Pregunta antes de viajar.</p>
+        </details>
+        <details>
+          <summary>¿Necesito un guía?</summary>
+          <p>Para las huellas de los gentiles, sí: se visitan solo con guía local. Para el bosque, pregunta al coordinar tu visita.</p>
+        </details>
+        <details>
+          <summary>¿Puedo llevarme un pedazo de madera fósil?</summary>
+          <p>No. La ley prohíbe llevarse o dañar los fósiles.</p>
+        </details>
+        <details>
+          <summary>¿Puedo comprar artesanías?</summary>
+          <p>Sí, se coordina directamente. Mira los <a href="productos.html">tejidos y tallados hechos en Sexi</a>.</p>
+        </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacto-visita" id="contacto">
+      <div class="contenedor">
+        <h2>Coordina tu visita</h2>
+        <p>Pregunta por la vía, los guías y el alojamiento antes de salir.</p>
+        <p class="contacto-boton" data-contacto="boton">Contacto próximamente</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie-columnas">
+        <div>
+          <h2>Piedra Chamana</h2>
+          <p>Página informativa e independiente sobre el distrito de Sexi, provincia de Santa Cruz, Cajamarca, Perú. No pertenece a ninguna entidad pública.</p>
+        </div>
+        <div>
+          <h2>Contacto</h2>
+          <p data-contacto>Contacto próximamente</p>
+        </div>
+      </div>
+      <details class="fuentes">
+        <summary>Fuentes de la información</summary>
+        <ol>
+          <li><a href="https://sexi.fossilbeds.org/wp-content/uploads/2023/04/El-Distrito-de-Sexi-es_2023.pdf">Distrito de Sexi</a></li>
+          <li><a href="https://sexi.fossilbeds.org/visitar/como-visitar/">Cómo visitar</a></li>
+          <li><a href="https://censos2025.inei.gob.pe/resultados/poblacion-total/dashboard">INEI, Censo 2025</a></li>
+          <li><a href="https://dialnet.unirioja.es/descarga/articulo/7930086.pdf">Woodcock y otros, 2020</a></li>
+          <li><a href="https://sexi.fossilbeds.org/">Bosque Petrificado Piedra Chamana</a></li>
+          <li><a href="http://www.geocities.ws/piedrachamana/atratur.htm">Piedra Chamana, atractivos turísticos (página antigua)</a></li>
+          <li><a href="https://depa-cajamarca.blogspot.com/2012/07/provincia-de-santa-cruz-cajamarca.html">Provincia de Santa Cruz, atractivos (blog, 2012)</a></li>
+          <li><a href="https://peru.fossilbeds.org/wp-content/uploads/2011/08/Sexi-EventsFestivals.pdf">Calendario de eventos de Sexi (2011)</a></li>
+        </ol>
+      </details>
+    </div>
+  </footer>
+</body>
+</html>

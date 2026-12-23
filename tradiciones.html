@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tradiciones y fiestas · Sexi, Cajamarca</title>
+  <meta name="description" content="La trilla con caballos, el rodeo, la siembra con yunta y las fiestas del distrito de Sexi, Cajamarca.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Tradiciones y fiestas · Sexi, Cajamarca">
+  <meta property="og:description" content="La trilla con caballos, el rodeo, la siembra con yunta y las fiestas del distrito de Sexi, Cajamarca.">
+  <meta property="og:url" content="https://criptonita2000.github.io/piedra-chamana/tradiciones.html">
+  <meta property="og:image" content="https://criptonita2000.github.io/piedra-chamana/img/compartir.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Piedra Chamana: un bosque de 39 millones de años en Sexi, Cajamarca">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/anillos.svg" type="image/svg+xml">
+  <link rel="preload" href="fuentes/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/main.js" defer></script>
+  <script src="js/calendario.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="index.html">Piedra Chamana <span>Sexi, Cajamarca</span></a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="bosque-petrificado.html">Bosque Petrificado</a></li>
+          <li><a href="gentiles.html">Huellas de los gentiles</a></li>
+          <li><a href="tradiciones.html" aria-current="page">Tradiciones</a></li>
+          <li><a href="productos.html">Hecho en Sexi</a></li>
+          <li><a href="visita.html">Planifica tu visita</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <div class="titulo-pagina">
+      <div class="contenedor">
+        <h1>Tradiciones</h1>
+        <p>Aquí los caballos todavía trillan el trigo.</p>
+      </div>
+    </div>
+
+    <section class="seccion">
+      <div class="contenedor dos-columnas trilla">
+        <div class="foto">
+          <p class="foto-pendiente">Foto pendiente: caballos en el cerco de la trilla</p>
+          <picture>
+            <source srcset="img/trilla.webp" type="image/webp">
+            <img src="img/trilla.jpg" alt="Caballos girando dentro del cerco para trillar el trigo" loading="lazy">
+          </picture>
+        </div>
+        <div>
+          <h2>La trilla</h2>
+          <p data-texto="tradiciones.trilla.texto">En julio y agosto, Sexi separa el grano del trigo con la fuerza de sus caballos.</p>
+          <ol class="pasos">
+            <li>
+              <h3 data-texto="tradiciones.trilla.pasos.0.titulo">Todos ayudan</h3>
+              <p data-texto="tradiciones.trilla.pasos.0.texto">La trilla se hace en minga: es trabajo comunal.</p>
+            </li>
+            <li>
+              <h3 data-texto="tradiciones.trilla.pasos.1.titulo">Los caballos giran</h3>
+              <p data-texto="tradiciones.trilla.pasos.1.texto">Dan vueltas dentro de un cerco circular y pisan el trigo. Así se separa el grano.</p>
+            </li>
+            <li>
+              <h3 data-texto="tradiciones.trilla.pasos.2.titulo">Se comparte el almuerzo</h3>
+              <p data-texto="tradiciones.trilla.pasos.2.texto">Quienes trabajan juntos también comen juntos.</p>
+            </li>
+            <li>
+              <h3 data-texto="tradiciones.trilla.pasos.3.titulo">Empanadas a las 4</h3>
+              <p data-texto="tradiciones.trilla.pasos.3.texto">A las 4 de la tarde se reparten empanadas.</p>
+            </li>
+            <li>
+              <h3 data-texto="tradiciones.trilla.pasos.4.titulo">La cena</h3>
+              <p data-texto="tradiciones.trilla.pasos.4.texto">El día termina con un guiso de cabrito o de cordero.</p>
+            </li>
+          </ol>
+          <a href="https://www.youtube.com/watch?v=sCps9ugHOU8">Ver un video de la trilla en YouTube</a>
+        </div>
+      </div>
+    </section>
+
+    <hr class="anillos">
+
+    <section class="seccion">
+      <div class="contenedor tres-columnas">
+        <div>
+          <h2>La siembra</h2>
+          <p data-texto="tradiciones.siembra.texto">De enero a marzo se siembra el trigo con yunta y arado de madera.</p>
+        </div>
+        <div>
+          <h2>El rodeo</h2>
+          <p data-texto="tradiciones.rodeo.texto">El ganado vive suelto en los campos. En el rodeo se junta para marcarlo.</p>
+        </div>
+        <div>
+          <h2>La maratón</h2>
+          <p data-texto="tradiciones.maraton.texto">Nació en 1996 como una carrera de unos 10 km, de La Colmena a Sexi, en noviembre. Estamos confirmando si se sigue corriendo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- js/calendario.js reemplaza esta lista con los datos de data/fiestas.json y agrega el filtro -->
+    <section class="calendario" id="calendario">
+      <div class="contenedor">
+        <h2>Calendario</h2>
+        <p>Las fiestas pueden cambiar de fecha. Confirma antes de viajar.</p>
+        <div class="filtro" id="filtro-mes" role="group" aria-label="Filtrar por mes" hidden></div>
+        <p class="calendario-aviso" id="calendario-aviso" role="status"></p>
+        <ul class="eventos" id="eventos">
+          <li><p>Enero a marzo</p><h3>Siembra del trigo</h3><p>Con yunta y arado de madera.</p></li>
+          <li><p>Mayo. Fecha por confirmar</p><h3>Fiesta de las Cruces</h3></li>
+          <li><p>Julio y agosto</p><h3>La trilla</h3><p>Los caballos pisan el trigo para separar el grano.</p></li>
+          <li><p>Noviembre. Fecha por confirmar</p><h3>Maratón Piedra Chamana</h3><p>Unos 10 km, de La Colmena a Sexi.</p></li>
+        </ul>
+        <a class="boton" href="visita.html">Planifica tu visita</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie-columnas">
+        <div>
+          <h2>Piedra Chamana</h2>
+          <p>Página informativa e independiente sobre el distrito de Sexi, provincia de Santa Cruz, Cajamarca, Perú. No pertenece a ninguna entidad pública.</p>
+        </div>
+        <div>
+          <h2>Contacto</h2>
+          <p data-contacto>Contacto próximamente</p>
+        </div>
+      </div>
+      <details class="fuentes">
+        <summary>Fuentes de la información</summary>
+        <ol>
+          <li><a href="https://sexi.fossilbeds.org/wp-content/uploads/2023/04/El-Distrito-de-Sexi-es_2023.pdf">Distrito de Sexi</a></li>
+          <li><a href="https://sexi.fossilbeds.org/visitar/como-visitar/">Cómo visitar</a></li>
+          <li><a href="https://censos2025.inei.gob.pe/resultados/poblacion-total/dashboard">INEI, Censo 2025</a></li>
+          <li><a href="https://dialnet.unirioja.es/descarga/articulo/7930086.pdf">Woodcock y otros, 2020</a></li>
+          <li><a href="https://sexi.fossilbeds.org/">Bosque Petrificado Piedra Chamana</a></li>
+          <li><a href="http://www.geocities.ws/piedrachamana/atratur.htm">Piedra Chamana, atractivos turísticos (página antigua)</a></li>
+          <li><a href="https://depa-cajamarca.blogspot.com/2012/07/provincia-de-santa-cruz-cajamarca.html">Provincia de Santa Cruz, atractivos (blog, 2012)</a></li>
+          <li><a href="https://peru.fossilbeds.org/wp-content/uploads/2011/08/Sexi-EventsFestivals.pdf">Calendario de eventos de Sexi (2011)</a></li>
+        </ol>
+      </details>
+    </div>
+  </footer>
+</body>
+</html>

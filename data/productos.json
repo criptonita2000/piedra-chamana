@@ -1,0 +1,16 @@
+{
+  "productos": [
+    { "id": "sombrero", "categoria": "artesania", "nombre": "Sombrero tejido", "en_mensaje": "el sombrero tejido", "descripcion": "Tejido a crochet.", "hecho_por": "Mujeres de Sexi", "precio": null, "foto": "img/sombrero-1.jpg", "foto_alt": "Sombrero tejido a crochet en Sexi, Cajamarca", "fuentes": [1, 6] },
+    { "id": "poncho", "categoria": "artesania", "nombre": "Poncho", "en_mensaje": "el poncho", "descripcion": "Lana hilada y teñida a mano, tejida en telar de cintura de origen prehispánico.", "hecho_por": "", "precio": null, "foto": null, "fuentes": [1] },
+    { "id": "manta", "categoria": "artesania", "nombre": "Manta", "en_mensaje": "la manta", "descripcion": "Lana hilada y teñida a mano, tejida en telar de cintura de origen prehispánico.", "hecho_por": "", "precio": null, "foto": null, "fuentes": [1] },
+    { "id": "frazada", "categoria": "artesania", "nombre": "Frazada", "en_mensaje": "la frazada", "descripcion": "", "hecho_por": "", "precio": null, "foto": null, "fuentes": [] },
+    { "id": "tallado", "categoria": "artesania", "nombre": "Tallado en madera", "en_mensaje": "el tallado en madera", "descripcion": "Piezas de madera talladas en Sexi.", "hecho_por": "Varones de Sexi", "precio": null, "foto": null, "fuentes": [6] },
+    { "id": "empanadas", "categoria": "comida", "nombre": "Empanadas", "descripcion": "Hechas con harina de trigo local.", "precio": null, "fuentes": [6] },
+    { "id": "cangas", "categoria": "comida", "nombre": "Cangas", "descripcion": "Hechas con harina de trigo local.", "precio": null, "fuentes": [6] },
+    { "id": "guiso-cabrito", "categoria": "comida", "nombre": "Guiso de cabrito", "descripcion": "", "precio": null, "fuentes": [6] },
+    { "id": "caldo-gallina", "categoria": "comida", "nombre": "Caldo de gallina", "descripcion": "", "precio": null, "fuentes": [6] },
+    { "id": "sopa-mote", "categoria": "comida", "nombre": "Sopa de mote", "descripcion": "", "precio": null, "fuentes": [6] },
+    { "id": "tamales", "categoria": "comida", "nombre": "Tamales", "descripcion": "", "precio": null, "fuentes": [6] },
+    { "id": "humitas", "categoria": "comida", "nombre": "Humitas", "descripcion": "", "precio": null, "fuentes": [6] }
+  ]
+}

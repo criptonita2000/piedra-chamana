@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hecho en Sexi, Cajamarca: tejidos, tallado y comida</title>
+  <meta name="description" content="Sombreros tejidos, ponchos, mantas, tallado en madera y comida del distrito de Sexi, Cajamarca.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Hecho en Sexi, Cajamarca: tejidos, tallado y comida">
+  <meta property="og:description" content="Sombreros tejidos, ponchos, mantas, tallado en madera y comida del distrito de Sexi, Cajamarca.">
+  <meta property="og:url" content="https://criptonita2000.github.io/piedra-chamana/productos.html">
+  <meta property="og:image" content="https://criptonita2000.github.io/piedra-chamana/img/compartir.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Piedra Chamana: un bosque de 39 millones de años en Sexi, Cajamarca">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/anillos.svg" type="image/svg+xml">
+  <link rel="preload" href="fuentes/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/main.js" defer></script>
+  <script src="js/productos.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="index.html">Piedra Chamana <span>Sexi, Cajamarca</span></a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="bosque-petrificado.html">Bosque Petrificado</a></li>
+          <li><a href="gentiles.html">Huellas de los gentiles</a></li>
+          <li><a href="tradiciones.html">Tradiciones</a></li>
+          <li><a href="productos.html" aria-current="page">Hecho en Sexi</a></li>
+          <li><a href="visita.html">Planifica tu visita</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <div class="titulo-pagina">
+      <div class="contenedor">
+        <h1>Hecho en Sexi, Cajamarca</h1>
+        <p>Sombreros tejidos a crochet, ponchos de telar, madera tallada y empanadas de trigo local.</p>
+      </div>
+    </div>
+
+    <!-- js/productos.js reemplaza las dos listas con los datos de data/productos.json -->
+    <section class="seccion">
+      <div class="contenedor">
+        <h2>Tejidos y madera</h2>
+        <p>Aquí no se paga en línea. El precio y la entrega se coordinan por WhatsApp.</p>
+        <ul class="artesanias" id="artesanias">
+          <li><h3>Sombrero tejido</h3></li>
+          <li><h3>Poncho</h3></li>
+          <li><h3>Manta</h3></li>
+          <li><h3>Frazada</h3></li>
+          <li><h3>Tallado en madera</h3></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="manos">
+      <div class="contenedor dos-columnas">
+        <div class="foto">
+          <p class="foto-pendiente">Foto pendiente: manos tejiendo un sombrero</p>
+          <picture>
+            <source srcset="img/artesana.webp" type="image/webp">
+            <img src="img/artesana.jpg" alt="Manos de una artesana de Sexi tejiendo a crochet" loading="lazy">
+          </picture>
+        </div>
+        <div>
+          <h2>Quién lo hace</h2>
+          <p data-texto="productos.quien_lo_hace.texto">Las mujeres de Sexi tejen los sombreros a crochet y los varones tallan la madera. Las mantas y los ponchos se hacen con lana hilada y teñida a mano, en telar de cintura, una técnica de origen prehispánico.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor dos-columnas solo-texto">
+        <div>
+          <h2>Qué se come</h2>
+          <ul class="comidas" id="comidas">
+          <li><h3>Empanadas</h3></li>
+          <li><h3>Cangas</h3></li>
+          <li><h3>Guiso de cabrito</h3></li>
+          <li><h3>Caldo de gallina</h3></li>
+          <li><h3>Sopa de mote</h3></li>
+          <li><h3>Tamales</h3></li>
+          <li><h3>Humitas</h3></li>
+          </ul>
+          <div id="contacto-comida"><p>Contacto próximamente</p></div>
+        </div>
+        <div class="foto">
+          <p class="foto-pendiente">Foto pendiente: empanadas o guiso de cabrito</p>
+          <picture>
+            <source srcset="img/comida.webp" type="image/webp">
+            <img src="img/comida.jpg" alt="Comida preparada en Sexi, Cajamarca" loading="lazy">
+          </picture>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <hr class="anillos">
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie-columnas">
+        <div>
+          <h2>Piedra Chamana</h2>
+          <p>Página informativa e independiente sobre el distrito de Sexi, provincia de Santa Cruz, Cajamarca, Perú. No pertenece a ninguna entidad pública.</p>
+        </div>
+        <div>
+          <h2>Contacto</h2>
+          <p data-contacto>Contacto próximamente</p>
+        </div>
+      </div>
+      <details class="fuentes">
+        <summary>Fuentes de la información</summary>
+        <ol>
+          <li><a href="https://sexi.fossilbeds.org/wp-content/uploads/2023/04/El-Distrito-de-Sexi-es_2023.pdf">Distrito de Sexi</a></li>
+          <li><a href="https://sexi.fossilbeds.org/visitar/como-visitar/">Cómo visitar</a></li>
+          <li><a href="https://censos2025.inei.gob.pe/resultados/poblacion-total/dashboard">INEI, Censo 2025</a></li>
+          <li><a href="https://dialnet.unirioja.es/descarga/articulo/7930086.pdf">Woodcock y otros, 2020</a></li>
+          <li><a href="https://sexi.fossilbeds.org/">Bosque Petrificado Piedra Chamana</a></li>
+          <li><a href="http://www.geocities.ws/piedrachamana/atratur.htm">Piedra Chamana, atractivos turísticos (página antigua)</a></li>
+          <li><a href="https://depa-cajamarca.blogspot.com/2012/07/provincia-de-santa-cruz-cajamarca.html">Provincia de Santa Cruz, atractivos (blog, 2012)</a></li>
+          <li><a href="https://peru.fossilbeds.org/wp-content/uploads/2011/08/Sexi-EventsFestivals.pdf">Calendario de eventos de Sexi (2011)</a></li>
+        </ol>
+      </details>
+    </div>
+  </footer>
+</body>
+</html>
